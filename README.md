@@ -3,8 +3,8 @@
  *
  * @category    INTG
  * @package     INTG_M247_Docker
- * @author      r.rajumishra@intelegencia.com
- * @date        2025-12-23
+ * @author      raju.mishra@intelegencia.com
+ * @date        2025-12-24
  */
 
 # Introduction : Install and configure Magento shop using docker

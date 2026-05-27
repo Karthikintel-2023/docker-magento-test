@@ -224,3 +224,7 @@ docker cp pfeifer-db:/db.sql db.sql
 sed 's/\sDEFINER=`[^`]*`@`[^`]*`//g' -i db.sql
 
 # TEST include
+# TEST include
+# TEST include
+# TEST include
+# TEST include

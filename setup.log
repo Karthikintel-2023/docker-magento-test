@@ -1,0 +1,61 @@
+--- Magento 2 Docker Setup ---
+What would you like to do?
+1) Set up a NEW Magento project [fresh install]
+2) Set up an EXISTING Magento project [import codebase + DB]
+Enter choice [1]: --- Magento 2 Docker Setup ---
+What would you like to do?
+1) Set up a NEW Magento project [fresh install]
+2) Set up an EXISTING Magento project [import codebase + DB]
+Select Web Server:
+  1) Nginx 1.18
+  2) Nginx 1.24 [default/recommended]
+Select Database Engine:
+  1) MySQL 8.0 [default/recommended]
+  2) MariaDB 10.6
+Select Search Engine:
+  1) Elasticsearch 7.17
+  2) Elasticsearch 8.11
+  3) OpenSearch 2.12
+  4) OpenSearch 2.14 [default/recommended]
+Setup initialized. Configuration saved to .env.
+Ready to generate docker-compose.yml and proceed with installation.
+--- Magento 2 Docker Setup ---
+Existing configuration found in .env.
+Proceeding with existing settings.
+Setup completed. Configuration saved to .env and docker-compose.yml.
+./setup.sh: line 145: EOF: command not found
+--- Magento 2 Docker Setup ---
+What would you like to do?
+1) Set up a NEW Magento project [fresh install]
+2) Set up an EXISTING Magento project [import codebase + DB]
+Select Web Server:
+  1) Nginx 1.18
+  2) Nginx 1.24 [default/recommended]
+Select Database Engine:
+  1) MySQL 8.0 [default/recommended]
+  2) MariaDB 10.6
+Select Search Engine:
+  1) Elasticsearch 7.17
+  2) Elasticsearch 8.11
+  3) OpenSearch 2.12
+  4) OpenSearch 2.14 [default/recommended]
+Setup completed. Configuration saved to .env and docker-compose.yml.
+--- Magento 2 Docker Setup ---
+What would you like to do?
+1) Set up a NEW Magento project [fresh install]
+2) Set up an EXISTING Magento project [import codebase + DB]
+Select Web Server:
+  1) Nginx 1.18
+  2) Nginx 1.24 [default/recommended]
+Select Database Engine:
+  1) MySQL 8.0 [default/recommended]
+  2) MariaDB 10.6
+Select Search Engine:
+  1) Elasticsearch 7.17
+  2) Elasticsearch 8.11
+  3) OpenSearch 2.12
+  4) OpenSearch 2.14 [default/recommended]
+Do you want to install Magento Sample Data?
+1) Yes — install sample data
+2) No — clean install only [default]
+Setup completed. Configuration saved to .env and docker-compose.yml.

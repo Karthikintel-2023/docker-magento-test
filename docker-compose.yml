@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  web:
+    image: nginx:1.24
+    container_name: pfeifer-web
+    volumes:
+      - .:/var/www/html
+    networks:
+      - pfeifer-network
+
+  db:
+    image: mysql:8.0
+    container_name: pfeifer-db
+    volumes:
+      - pfeifer_db_data:/var/lib/mysql
+    networks:
+      - pfeifer-network
+
+  search:
+    image: opensearch:2.14
+    container_name: pfeifer-search
+    volumes:
+      - pfeifer_search_data:/usr/share/opensearch/data
+    networks:
+      - pfeifer-network
+
+networks:
+  pfeifer-network:
+    driver: bridge
+
+volumes:
+  pfeifer_db_data:
+  pfeifer_search_data:

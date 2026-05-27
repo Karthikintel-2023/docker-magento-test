@@ -222,3 +222,5 @@ docker cp pfeifer-db:/db.sql db.sql
 
 # Remove DEFINER from dump DB
 sed 's/\sDEFINER=`[^`]*`@`[^`]*`//g' -i db.sql
+
+# TEST include
